@@ -40,7 +40,11 @@ Do not use this as a generic Survivors framework, reusable combat rules package,
 
 Unity compatibility: `6000.3` or newer.
 
-Install from Unity Package Manager with one of these Git URLs:
+1. In Unity Package Manager, choose **Install package from Git URL**. Enter `https://github.com/Deucarian/Bootstrap.git#main` for Stable or `https://github.com/Deucarian/Bootstrap.git#develop` for Development.
+2. Open **Tools > Deucarian > Set Up or Repair...**. Choose the matching channel, review Editor, Logging and Package Installer, then confirm setup.
+3. After compilation, open **Tools > Deucarian > Package Installer...**. Select **Survivors**, review the dependencies and install.
+
+### Direct references for projects that already resolve all dependencies
 
 ```json
 "com.deucarian.template.game.survivors": "https://github.com/Deucarian/Template-Game-Survivors.git#main"
@@ -54,7 +58,7 @@ Use `#main` for stable package consumption and `#develop` when testing active pa
 
 ## Play In 3 Minutes
 
-1. Add the package through Package Manager.
+1. Complete the installation above, then select the template in Package Manager.
 2. Import the `Basic Survivors Game` sample.
 3. Open `Basic Survivors Game/Scenes/BasicSurvivorsGame.unity` under the current imported Survivors sample in `Assets/Samples`.
 4. Press Play, then choose Standard Run with `1`/Enter or Sprint Run with `2`/`S`.
