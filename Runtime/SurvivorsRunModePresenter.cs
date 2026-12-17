@@ -34,7 +34,7 @@ namespace Deucarian.TemplateGameSurvivors
             Rect rect = SurvivorsScreenLayout.ResolveCenteredPanelRect(820f, 430f, 340f, 360f, 20f);
             float width = rect.width;
             GUI.Box(rect, "Choose Run Mode");
-            GUI.Label(new Rect(rect.x + 28f, rect.y + 34f, width - 56f, 28f), "Deucarian Survivors Run", _styles.HudTitleStyle);
+            GUI.Label(new Rect(rect.x + 28f, rect.y + 34f, width - 56f, 28f), "KernKit Survivors Run", _styles.HudTitleStyle);
             GUI.Label(new Rect(rect.x + 28f, rect.y + 64f, width - 56f, 22f), "Pick Standard / Human Playtest for the full 30-minute arc or Sprint Run for the compact five-minute loop.", _styles.HudLabelStyle);
 
             float viewOffset = 98f;

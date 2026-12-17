@@ -102,7 +102,8 @@ namespace Deucarian.TemplateGameSurvivors.PlayModeTests
             if (!string.IsNullOrWhiteSpace(currentVersion) &&
                 normalized.IndexOf("/" + currentVersion + "/", StringComparison.OrdinalIgnoreCase) >= 0) score += 100;
             if (normalized.IndexOf("/com.deucarian.template.game.survivors/", StringComparison.OrdinalIgnoreCase) >= 0) score += 20;
-            if (normalized.IndexOf("/Deucarian Template Game - Survivors/", StringComparison.OrdinalIgnoreCase) >= 0) score += 10;
+            if (normalized.IndexOf("/KernKit Survivors/", StringComparison.OrdinalIgnoreCase) >= 0 ||
+                normalized.IndexOf("/Deucarian Template Game - Survivors/", StringComparison.OrdinalIgnoreCase) >= 0) score += 10;
             if (normalized.IndexOf("/Basic Survivors Game/Scenes/", StringComparison.OrdinalIgnoreCase) >= 0) score += 5;
             return score;
         }
